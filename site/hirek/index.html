@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Szombathelyi Neumann János Általános Iskola legfrissebb hírei és eseményei.">
+  <title>Hírek | Neumann János Általános Iskola</title>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+
+  <!-- Skip link -->
+  <a href="#main-content" class="skip-link">Ugrás a tartalomhoz</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="container site-header__inner">
+      <a href="../index.html" class="site-header__logo" aria-label="Főoldal">
+        <span class="site-header__logo-icon" aria-hidden="true">N</span>
+        <span class="site-header__logo-text">
+          Neumann János Általános Iskola
+          <small>Szombathely</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Fő navigáció">
+        <ul class="main-nav__list">
+          <li><a href="../index.html" class="main-nav__link">Kezdőlap</a></li>
+          <li><a href="../hirek/index.html" class="main-nav__link main-nav__link--active" aria-current="page">Hírek</a></li>
+          <li><a href="../archivum/index.html" class="main-nav__link">Archívum</a></li>
+          <li><a href="../dokumentumok/index.html" class="main-nav__link">Dokumentumok</a></li>
+          <li><a href="../iskolankrol/index.html" class="main-nav__link">Iskolánkról</a></li>
+          <li><a href="../palyaorientacio/index.html" class="main-nav__link">Pályaorientáció</a></li>
+          <li><a href="../leendo-elsosoknek/index.html" class="main-nav__link">Leendő elsősöknek</a></li>
+          <li><a href="../etkezes/index.html" class="main-nav__link">Étkezés</a></li>
+          <li><a href="../galeria/index.html" class="main-nav__link">Galéria</a></li>
+          <li><a href="../elerhetoseg/index.html" class="main-nav__link">Elérhetőség</a></li>
+        </ul>
+      </nav>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menü megnyitása">
+        <span class="menu-toggle__icon" aria-hidden="true">
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile navigation -->
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobil navigáció">
+    <ul class="mobile-nav__list">
+      <li><a href="../index.html" class="mobile-nav__link">Kezdőlap</a></li>
+      <li><a href="../hirek/index.html" class="mobile-nav__link mobile-nav__link--active" aria-current="page">Hírek</a></li>
+      <li><a href="../archivum/index.html" class="mobile-nav__link">Archívum</a></li>
+      <li><a href="../dokumentumok/index.html" class="mobile-nav__link">Dokumentumok</a></li>
+      <li><a href="../iskolankrol/index.html" class="mobile-nav__link">Iskolánkról</a></li>
+      <li><a href="../palyaorientacio/index.html" class="mobile-nav__link">Pályaorientáció</a></li>
+      <li><a href="../leendo-elsosoknek/index.html" class="mobile-nav__link">Leendő elsősöknek</a></li>
+      <li><a href="../etkezes/index.html" class="mobile-nav__link">Étkezés</a></li>
+      <li><a href="../galeria/index.html" class="mobile-nav__link">Galéria</a></li>
+      <li><a href="../elerhetoseg/index.html" class="mobile-nav__link">Elérhetőség</a></li>
+    </ul>
+  </nav>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <div class="container">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb__list">
+          <li class="breadcrumb__item">
+            <a href="../index.html" class="breadcrumb__link">Kezdőlap</a>
+          </li>
+          <li class="breadcrumb__item">
+            <span class="breadcrumb__current" aria-current="page">Hírek</span>
+          </li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Page header -->
+  <div class="page-header">
+    <div class="container">
+      <h1 class="page-header__title">Hírek, események</h1>
+      <p class="page-header__desc">Iskolánk legfrissebb hírei és eseményei</p>
+    </div>
+  </div>
+
+  <!-- Main content -->
+  <main id="main-content">
+    <div class="container section">
+
+      <!-- Search box -->
+      <div class="search-box">
+        <svg class="search-box__icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <label for="news-search" class="sr-only">Keresés a hírek között</label>
+        <input type="search" id="news-search" class="search-box__input" placeholder="Keresés a hírek között..." autocomplete="off">
+        <button type="button" id="news-search-clear" class="search-box__clear" aria-label="Keresés törlése">
+          <svg width="20" height="20" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <!-- News list -->
+      <div id="news-list-container" class="news-list">
+
+        <!-- 1. A magyar kultúra napja (2026-01-22) -->
+        <article class="news-item" data-title="A magyar kultúra napja" data-excerpt="1989 óta január 22-én ünnepeljük a magyar kultúra napját, annak emlékére, hogy Kölcsey Ferenc 1823-ban ezen a napon tisztázta le a Himnusz kéziratát. Diákjaink ünnepi műsorral és vetélkedővel emlékeztek meg a jeles napról.">
+          <img src="../assets/images/flickr-01.jpg" alt="A magyar kultúra napja" class="news-item__image" loading="lazy">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2026-01-22">2026. január 22.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="magyar-kultura-napja.html">A magyar kultúra napja</a>
+            </h2>
+            <p class="news-item__excerpt">1989 óta január 22-én ünnepeljük a magyar kultúra napját, annak emlékére, hogy Kölcsey Ferenc 1823-ban ezen a napon tisztázta le a Himnusz kéziratát. Diákjaink ünnepi műsorral és vetélkedővel emlékeztek meg a jeles napról.</p>
+            <a href="magyar-kultura-napja.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 2. Nyelvhelyességi verseny (2026-01-22) -->
+        <article class="news-item" data-title="Nyelvhelyességi verseny" data-excerpt="Szombathely város negyedik osztályosainak nyelvhelyességi versenyén 22 tanuló mérte össze tudását. Első helyezett: Pezenhoffer Nóra (Gotthard), második: Domina Réka (Zrínyi), harmadik: Fehérvári Bence (Zrínyi).">
+          <img src="../assets/images/nyelvesz.jpg" alt="Nyelvhelyességi verseny" class="news-item__image" loading="lazy">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2026-01-22">2026. január 22.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="nyelvhelyessegi-verseny.html">Nyelvhelyességi verseny</a>
+            </h2>
+            <p class="news-item__excerpt">Szombathely város negyedik osztályosainak nyelvhelyességi versenyén 22 tanuló mérte össze tudását. Első helyezett: Pezenhoffer Nóra (Gotthard), második: Domina Réka (Zrínyi), harmadik: Fehérvári Bence (Zrínyi).</p>
+            <a href="nyelvhelyessegi-verseny.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 3. Karácsonyi Kreatív Történetírás – angol verseny (2026-01-15) -->
+        <article class="news-item" data-title="Karácsonyi Kreatív Történetírás – angol verseny" data-excerpt="Horváth Sára (6. osztály) országosan 4. helyezést ért el A2 szinten, Loksa Lilla (8. osztály) pedig az 5. helyen végzett B2 szinten a Karácsonyi Kreatív Történetírás angol nyelvű versenyen.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2026-01-15">2026. január 15.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="karacsonyi-kreativ-tortenetiras.html">Karácsonyi Kreatív Történetírás – angol verseny</a>
+            </h2>
+            <p class="news-item__excerpt">Horváth Sára (6. osztály) országosan 4. helyezést ért el A2 szinten, Loksa Lilla (8. osztály) pedig az 5. helyen végzett B2 szinten a Karácsonyi Kreatív Történetírás angol nyelvű versenyen.</p>
+            <a href="karacsonyi-kreativ-tortenetiras.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 4. Pályaorientációs nap – Rendőrség (1-2. évfolyam) (2025-12-18) -->
+        <article class="news-item" data-title="Pályaorientációs nap – Rendőrség (1-2. évfolyam)" data-excerpt="A Rendőrség munkájának számos területével ismerkedhettek meg a kicsik: kutyás bemutató, ujjlenyomat-vétel, közlekedésrendészeti egyenruhák és közlekedési táblák összerakása rendőri segítséggel.">
+          <img src="../assets/images/school-life-2.jpg" alt="Pályaorientációs nap – Rendőrség (1-2. évfolyam)" class="news-item__image" loading="lazy">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-12-18">2025. december 18.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="palyaorientacios-nap-also.html">Pályaorientációs nap – Rendőrség (1-2. évfolyam)</a>
+            </h2>
+            <p class="news-item__excerpt">A Rendőrség munkájának számos területével ismerkedhettek meg a kicsik: kutyás bemutató, ujjlenyomat-vétel, közlekedésrendészeti egyenruhák és közlekedési táblák összerakása rendőri segítséggel.</p>
+            <a href="palyaorientacios-nap-also.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 5. Pályaorientációs nap – felső tagozat (2025-12-17) -->
+        <article class="news-item" data-title="Pályaorientációs nap – felső tagozat" data-excerpt="Felső tagozatos diákjaink az Egészségügyi Kamara, a Vakok és Gyengénlátók Szövetsége, rendőrségi prevenciós programok, iskolalátogatások és a Next Gen Projekt megújuló energiás műhelyén vettek részt.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-12-17">2025. december 17.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="palyaorientacios-nap-felso.html">Pályaorientációs nap – felső tagozat</a>
+            </h2>
+            <p class="news-item__excerpt">Felső tagozatos diákjaink az Egészségügyi Kamara, a Vakok és Gyengénlátók Szövetsége, rendőrségi prevenciós programok, iskolalátogatások és a Next Gen Projekt megújuló energiás műhelyén vettek részt.</p>
+            <a href="palyaorientacios-nap-felso.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 6. Madárkarácsony a Csodakertben (2025-12-16) -->
+        <article class="news-item" data-title="Madárkarácsony a Csodakertben" data-excerpt="A napközis csoportok madáretető-készítéssel és finomságok kihelyezésével díszítették a Csodakert fáit. A gyerekek versekkel és dalokkal köszöntötték a madarakat, két új etetővel gazdagodott a kert.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-12-16">2025. december 16.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="madarkaracsony.html">Madárkarácsony a Csodakertben</a>
+            </h2>
+            <p class="news-item__excerpt">A napközis csoportok madáretető-készítéssel és finomságok kihelyezésével díszítették a Csodakert fáit. A gyerekek versekkel és dalokkal köszöntötték a madarakat, két új etetővel gazdagodott a kert.</p>
+            <a href="madarkaracsony.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 7. Lezárult a csokigyűjtés (2025-12-12) -->
+        <article class="news-item" data-title="Lezárult a csokigyűjtés" data-excerpt="Rengeteg csoki és nassolnivaló gyűlt össze a Dr. Bohóc Mosolyszolgálat javára. A hagyományos gyűjtés keretében kórházban fekvő gyermekek és gyermekotthonok lakói kaptak karácsonyi meglepetést.">
+          <img src="../assets/images/csokigyujtes.jpg" alt="Lezárult a csokigyűjtés" class="news-item__image" loading="lazy">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-12-12">2025. december 12.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="csokigyujtes.html">Lezárult a csokigyűjtés</a>
+            </h2>
+            <p class="news-item__excerpt">Rengeteg csoki és nassolnivaló gyűlt össze a Dr. Bohóc Mosolyszolgálat javára. A hagyományos gyűjtés keretében kórházban fekvő gyermekek és gyermekotthonok lakói kaptak karácsonyi meglepetést.</p>
+            <a href="csokigyujtes.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 8. Grazi összefoglaló (2025-12-10) -->
+        <article class="news-item" data-title="Grazi összefoglaló" data-excerpt="A 7-8. évfolyam meglátogatta a Zotter Csokoládégyárat kóstolóval és simogatóállatkerttel, megcsodálta a jégbetlehemet, felmászott az óratoronyba a város panorámájáért, és ellátogatott az adventi vásárba.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-12-10">2025. december 10.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="grazi-kirandulas.html">Grazi összefoglaló</a>
+            </h2>
+            <p class="news-item__excerpt">A 7-8. évfolyam meglátogatta a Zotter Csokoládégyárat kóstolóval és simogatóállatkerttel, megcsodálta a jégbetlehemet, felmászott az óratoronyba a város panorámájáért, és ellátogatott az adventi vásárba.</p>
+            <a href="grazi-kirandulas.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 9. Felejthetetlen koncertélmény Budapesten (2025-12-06) -->
+        <article class="news-item" data-title="Felejthetetlen koncertélmény Budapesten" data-excerpt="A 7.a osztályos diákok részt vettek Havasi Balázs Symphonic Arena Show-ján a budapesti Sportarénában, ahol a klasszikus és kortárs zenei elemek szimfonikus zenekarral és fényeffektekkel párosultak.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-12-06">2025. december 6.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="havasi-koncert.html">Felejthetetlen koncertélmény Budapesten</a>
+            </h2>
+            <p class="news-item__excerpt">A 7.a osztályos diákok részt vettek Havasi Balázs Symphonic Arena Show-ján a budapesti Sportarénában, ahol a klasszikus és kortárs zenei elemek szimfonikus zenekarral és fényeffektekkel párosultak.</p>
+            <a href="havasi-koncert.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 10. Megyei angol nyelvű versmondó verseny (2025-12-03) -->
+        <article class="news-item" data-title="Megyei angol nyelvű versmondó verseny" data-excerpt="Nyolc diákunk indult a megyei angol versmondó versenyen. Cziszer Amira 5.a, Holbok Lili Médi 5.a, Varga Vencel Ágoston 7.a és Palkó Dina Anna 8.a arany minősítést kapott.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-12-03">2025. december 3.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="angol-versmondo-verseny.html">Megyei angol nyelvű versmondó verseny</a>
+            </h2>
+            <p class="news-item__excerpt">Nyolc diákunk indult a megyei angol versmondó versenyen. Cziszer Amira 5.a, Holbok Lili Médi 5.a, Varga Vencel Ágoston 7.a és Palkó Dina Anna 8.a arany minősítést kapott.</p>
+            <a href="angol-versmondo-verseny.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 11. NyelvÉsz verseny – továbbjutás a megyei fordulóba (2025-12-01) -->
+        <article class="news-item" data-title="NyelvÉsz verseny – továbbjutás a megyei fordulóba" data-excerpt="Román Stefánia 5.a és Szakonyi Flóra 5.a bejutott a NyelvÉsz verseny megyei fordulójába, melyet februárban rendeznek meg.">
+          <img src="../assets/images/nyelvesz.jpg" alt="NyelvÉsz verseny – továbbjutás a megyei fordulóba" class="news-item__image" loading="lazy">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-12-01">2025. december 1.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="nyelvesz-verseny.html">NyelvÉsz verseny – továbbjutás a megyei fordulóba</a>
+            </h2>
+            <p class="news-item__excerpt">Román Stefánia 5.a és Szakonyi Flóra 5.a bejutott a NyelvÉsz verseny megyei fordulójába, melyet februárban rendeznek meg.</p>
+            <a href="nyelvesz-verseny.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 12. Balogunyomi Meseház megnyitója (2025-11-29) -->
+        <article class="news-item" data-title="Balogunyomi Meseház megnyitója" data-excerpt="A 3.b osztályos tanulói szívet, lelket melengető műsorral nyitották meg a Meseházat: versek, tánc és dal hangzott el. A megnyitón egy 2 méteres éneklő, táncoló jegesmedve mascot is megjelent.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-11-29">2025. november 29.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="balogunyomi-mesehaz.html">Balogunyomi Meseház megnyitója</a>
+            </h2>
+            <p class="news-item__excerpt">A 3.b osztályos tanulói szívet, lelket melengető műsorral nyitották meg a Meseházat: versek, tánc és dal hangzott el. A megnyitón egy 2 méteres éneklő, táncoló jegesmedve mascot is megjelent.</p>
+            <a href="balogunyomi-mesehaz.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 13. Irodalmi csapatverseny (2025-11-20) -->
+        <article class="news-item" data-title="Irodalmi csapatverseny" data-excerpt="A „Csillaglányok" csapat (Huszár Júlia, Palkó Dina, Forján Jázmin, 8.a) a 4. helyen végzett a megyei versenyen. Egri vár-dioráma és regényjelenet-dramatizálás is szerepelt a feladatok között.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-11-20">2025. november 20.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="irodalmi-csapatverseny.html">Irodalmi csapatverseny</a>
+            </h2>
+            <p class="news-item__excerpt">A „Csillaglányok" csapat (Huszár Júlia, Palkó Dina, Forján Jázmin, 8.a) a 4. helyen végzett a megyei versenyen. Egri vár-dioráma és regényjelenet-dramatizálás is szerepelt a feladatok között.</p>
+            <a href="irodalmi-csapatverseny.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 14. „Iskolás leszek" program (2025-11-19) -->
+        <article class="news-item" data-title="„Iskolás leszek" program" data-excerpt="A leendő elsős tanítónők műhelyfoglalkozásokat tartottak az óvodásoknak: fejtörők, mondókázás, kézművesség és akadálypálya, hogy felkészüljenek az iskolakezdésre.">
+          <img src="../assets/images/school-life-1.jpg" alt="„Iskolás leszek" program" class="news-item__image" loading="lazy">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-11-19">2025. november 19.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="iskolas-leszek-program.html">„Iskolás leszek" program</a>
+            </h2>
+            <p class="news-item__excerpt">A leendő elsős tanítónők műhelyfoglalkozásokat tartottak az óvodásoknak: fejtörők, mondókázás, kézművesség és akadálypálya, hogy felkészüljenek az iskolakezdésre.</p>
+            <a href="iskolas-leszek-program.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 15. A magyar nyelv napja (2025-11-13) -->
+        <article class="news-item" data-title="A magyar nyelv napja" data-excerpt="Nyelvi TOTÓ vetélkedőn 78 harmadik-negyedik évfolyamos tanuló vett részt, 14-en hibátlanul teljesítették. A „Betűk és képek" rajzpályázat győzteseit is kihirdették.">
+          <img src="../assets/images/magyar-nyelv-napja.jpg" alt="A magyar nyelv napja" class="news-item__image" loading="lazy">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-11-13">2025. november 13.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="magyar-nyelv-napja.html">A magyar nyelv napja</a>
+            </h2>
+            <p class="news-item__excerpt">Nyelvi TOTÓ vetélkedőn 78 harmadik-negyedik évfolyamos tanuló vett részt, 14-en hibátlanul teljesítették. A „Betűk és képek" rajzpályázat győzteseit is kihirdették.</p>
+            <a href="magyar-nyelv-napja.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 16. Neumann-os Halloween (2025-10-31) -->
+        <article class="news-item" data-title="Neumann-os Halloween" data-excerpt="Faragott tökök díszítették a folyosókat, jelmezfelvonulás zajlott „Trick or Treat" felkiáltással. A tökfaragó verseny győztesei: Ágrez-Bita Benedek 4.a (1.), Pusztai Mia 8.c (2.), Karikás Levente 3.c (3.).">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-10-31">2025. október 31.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="halloween.html">Neumann-os Halloween</a>
+            </h2>
+            <p class="news-item__excerpt">Faragott tökök díszítették a folyosókat, jelmezfelvonulás zajlott „Trick or Treat" felkiáltással. A tökfaragó verseny győztesei: Ágrez-Bita Benedek 4.a (1.), Pusztai Mia 8.c (2.), Karikás Levente 3.c (3.).</p>
+            <a href="halloween.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 17. Felemás zoknik napja (2025-10-28) -->
+        <article class="news-item" data-title="Felemás zoknik napja" data-excerpt="Színes, felemás zoknikkal fejezték ki a tanulók az empátiát és a támogatást, tiltakozva a bántalmazás ellen. Az üzenet: mindenki megérdemli a tiszteletet és a szeretetet.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-10-28">2025. október 28.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="felemas-zoknik-napja.html">Felemás zoknik napja</a>
+            </h2>
+            <p class="news-item__excerpt">Színes, felemás zoknikkal fejezték ki a tanulók az empátiát és a támogatást, tiltakozva a bántalmazás ellen. Az üzenet: mindenki megérdemli a tiszteletet és a szeretetet.</p>
+            <a href="felemas-zoknik-napja.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 18. Angol nyelvű színház – The Great Gatsby (2025-10-22) -->
+        <article class="news-item" data-title="Angol nyelvű színház – The Great Gatsby" data-excerpt="Felsős diákjaink az American Drama Group Europe társulat angol nyelvű előadásában tekintették meg a Great Gatsby feldolgozást a Weöres Sándor Színházban, az angol nyelv motiválása érdekében.">
+          <img src="../assets/images/gatsby-szinhaz.jpg" alt="Angol nyelvű színház – The Great Gatsby" class="news-item__image" loading="lazy">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-10-22">2025. október 22.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="great-gatsby-szinhaz.html">Angol nyelvű színház – The Great Gatsby</a>
+            </h2>
+            <p class="news-item__excerpt">Felsős diákjaink az American Drama Group Europe társulat angol nyelvű előadásában tekintették meg a Great Gatsby feldolgozást a Weöres Sándor Színházban, az angol nyelv motiválása érdekében.</p>
+            <a href="great-gatsby-szinhaz.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 19. Falmászás (2025-10-22) -->
+        <article class="news-item" data-title="Falmászás" data-excerpt="Az 5.a osztály az Oladi Általános Iskolában falmászó tevékenységen vett részt, bátorságukat és ügyességüket bizonyítva.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-10-22">2025. október 22.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="falmazas.html">Falmászás</a>
+            </h2>
+            <p class="news-item__excerpt">Az 5.a osztály az Oladi Általános Iskolában falmászó tevékenységen vett részt, bátorságukat és ügyességüket bizonyítva.</p>
+            <a href="falmazas.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 20. Nyolcadikos pályaorientációs órák (2025-10-21) -->
+        <article class="news-item" data-title="Nyolcadikos pályaorientációs órák" data-excerpt="A Pécsi Tudományegyetem egészségügyi iskolájának és a Vas Megyei gazdasági-informatikai technikumnak a képviselői mutatták be programjaikat és válaszoltak a diákok kérdéseire.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-10-21">2025. október 21.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="nyolcadikos-palyaorientacios-orak.html">Nyolcadikos pályaorientációs órák</a>
+            </h2>
+            <p class="news-item__excerpt">A Pécsi Tudományegyetem egészségügyi iskolájának és a Vas Megyei gazdasági-informatikai technikumnak a képviselői mutatták be programjaikat és válaszoltak a diákok kérdéseire.</p>
+            <a href="nyolcadikos-palyaorientacios-orak.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 21. „Nyitnikék" program (2025-10-20) -->
+        <article class="news-item" data-title="„Nyitnikék" program" data-excerpt="Óvodások és szüleik látogatták meg az iskolaépületet. A gyerekek kézműves foglalkozásokon, táncon és bábszínházi előadásokon vehettek részt.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-10-20">2025. október 20.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="nyitnikek-program.html">„Nyitnikék" program</a>
+            </h2>
+            <p class="news-item__excerpt">Óvodások és szüleik látogatták meg az iskolaépületet. A gyerekek kézműves foglalkozásokon, táncon és bábszínházi előadásokon vehettek részt.</p>
+            <a href="nyitnikek-program.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 22. Élménybeszámoló – Gombakiállítás (2025-10-18) -->
+        <article class="news-item" data-title="Élménybeszámoló – Gombakiállítás" data-excerpt="A 2. évfolyam a piaci gombakiállításon ismerkedett a gombafajokkal, gombaismereti vetélkedőn vett részt, bejárta a piac terményeit és virágait, végül lángost kaptak.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-10-18">2025. október 18.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="gomba-kiallitas.html">Élménybeszámoló – Gombakiállítás</a>
+            </h2>
+            <p class="news-item__excerpt">A 2. évfolyam a piaci gombakiállításon ismerkedett a gombafajokkal, gombaismereti vetélkedőn vett részt, bejárta a piac terményeit és virágait, végül lángost kaptak.</p>
+            <a href="gomba-kiallitas.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 23. Cyberjump Győr (2025-10-11) -->
+        <article class="news-item" data-title="Cyberjump Győr" data-excerpt="A 8.a és 8.b osztály aktív délelőttöt töltött a győri trambulinparkban, ebéddel és szabadprogrammal egybekötve.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-10-11">2025. október 11.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="cyberjump-gyor.html">Cyberjump Győr</a>
+            </h2>
+            <p class="news-item__excerpt">A 8.a és 8.b osztály aktív délelőttöt töltött a győri trambulinparkban, ebéddel és szabadprogrammal egybekötve.</p>
+            <a href="cyberjump-gyor.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 24. BRINGASULI program – 5.b (2025-10-10) -->
+        <article class="news-item" data-title="BRINGASULI program – 5.b" data-excerpt="A tanulók közlekedési szabályokat gyakoroltak: indítás, megállás, szlalom, jelzésadás, kanyarodás. Városi forgalomban is navigáltak, játékos gyorsasági és ügyességi feladatokkal.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-10-10">2025. október 10.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="bringasuli-5b.html">BRINGASULI program – 5.b</a>
+            </h2>
+            <p class="news-item__excerpt">A tanulók közlekedési szabályokat gyakoroltak: indítás, megállás, szlalom, jelzésadás, kanyarodás. Városi forgalomban is navigáltak, játékos gyorsasági és ügyességi feladatokkal.</p>
+            <a href="bringasuli-5b.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 25. Történész tanoncok – Levéltár látogatás (2025-10-07) -->
+        <article class="news-item" data-title="Történész tanoncok – Levéltár látogatás" data-excerpt="Diákok családfakutatást végeztek, bejárták a Levéltár épülete alatti egykori vármegyei börtönt és dologházat, és megismerték Sobri Jóskát és Savanyú Jóskát.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-10-07">2025. október 7.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="tortenesz-tanoncok.html">Történész tanoncok – Levéltár látogatás</a>
+            </h2>
+            <p class="news-item__excerpt">Diákok családfakutatást végeztek, bejárták a Levéltár épülete alatti egykori vármegyei börtönt és dologházat, és megismerték Sobri Jóskát és Savanyú Jóskát.</p>
+            <a href="tortenesz-tanoncok.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 26. Örkény István egypercesek – Lázár Ervin Program (2025-10-06) -->
+        <article class="news-item" data-title="Örkény István egypercesek – Lázár Ervin Program" data-excerpt="A 6-7. évfolyam a Weöres Sándor Színház JátsszMa diákstúdiójában tekintette meg Örkény egyperceseit új megvilágításban.">
+          <img src="../assets/images/szinhaz-1.jpeg" alt="Örkény István egypercesek – Lázár Ervin Program" class="news-item__image" loading="lazy">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-10-06">2025. október 6.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="orkeny-egypercesek.html">Örkény István egypercesek – Lázár Ervin Program</a>
+            </h2>
+            <p class="news-item__excerpt">A 6-7. évfolyam a Weöres Sándor Színház JátsszMa diákstúdiójában tekintette meg Örkény egyperceseit új megvilágításban.</p>
+            <a href="orkeny-egypercesek.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 27. Pályaválasztási és Képzési Kiállítás (2025-10-05) -->
+        <article class="news-item" data-title="Pályaválasztási és Képzési Kiállítás" data-excerpt="A hetedik és nyolcadik évfolyam a HALADÁS Sportkomplexumban rendezett kiállításon ismerkedett a képzési és pályaválasztási lehetőségekkel.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-10-05">2025. október 5.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="palyavalasztasi-kiallitas.html">Pályaválasztási és Képzési Kiállítás</a>
+            </h2>
+            <p class="news-item__excerpt">A hetedik és nyolcadik évfolyam a HALADÁS Sportkomplexumban rendezett kiállításon ismerkedett a képzési és pályaválasztási lehetőségekkel.</p>
+            <a href="palyavalasztasi-kiallitas.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 28. Harry Potter napok zárása (2025-10-04) -->
+        <article class="news-item" data-title="Harry Potter napok zárása" data-excerpt="Rajzverseny díjazottjai – alsó: Kemény Elizabet 2.b, Barasits Dorina 3.b, Várvölgyi Korina 4.c; felső: Könczöl Réka 5.c. Kvízverseny győztesei hat évfolyamból kerültek ki.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-10-04">2025. október 4.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="harry-potter-napok-zaras.html">Harry Potter napok zárása</a>
+            </h2>
+            <p class="news-item__excerpt">Rajzverseny díjazottjai – alsó: Kemény Elizabet 2.b, Barasits Dorina 3.b, Várvölgyi Korina 4.c; felső: Könczöl Réka 5.c. Kvízverseny győztesei hat évfolyamból kerültek ki.</p>
+            <a href="harry-potter-napok-zaras.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 29. Városi floorball diákolimpia (2025-10-03) -->
+        <article class="news-item" data-title="Városi floorball diákolimpia" data-excerpt="A fiú csapat 3. helyen végzett a csoportjában, a lány csapat a 4. helyet szerezte meg összesítésben (csoportjában 2., továbbjutott).">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-10-03">2025. október 3.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="floorball-olimpia.html">Városi floorball diákolimpia</a>
+            </h2>
+            <p class="news-item__excerpt">A fiú csapat 3. helyen végzett a csoportjában, a lány csapat a 4. helyet szerezte meg összesítésben (csoportjában 2., továbbjutott).</p>
+            <a href="floorball-olimpia.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 30. Harry Potter napok az iskolában (2025-10-01) -->
+        <article class="news-item" data-title="Harry Potter napok az iskolában" data-excerpt="Kiállítás és bűvész Nagy Jonathan show-ja nyitotta a hetet. Angol nyelvi projektbemutatók, fotósarok kellékekkel, diákkvíz-versenyek, különleges órák és varázslónap zárta a programot.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-10-01">2025. október 1.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="harry-potter-napok.html">Harry Potter napok az iskolában</a>
+            </h2>
+            <p class="news-item__excerpt">Kiállítás és bűvész Nagy Jonathan show-ja nyitotta a hetet. Angol nyelvi projektbemutatók, fotósarok kellékekkel, diákkvíz-versenyek, különleges órák és varázslónap zárta a programot.</p>
+            <a href="harry-potter-napok.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 31. Október 1. – a zene világnapja (2025-10-01) -->
+        <article class="news-item" data-title="Október 1. – a zene világnapja" data-excerpt="A 8. évfolyam a Magyar Zene Házába látogatott: az őskortól a 2010-es évekig tartó zenei utazás vizuális, auditív és taktilis elemekkel. Vajdahunyad vára, Hősök tere, Néprajzi Múzeum és karaoke az úton.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-10-01">2025. október 1.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="zene-vilagnapja.html">Október 1. – a zene világnapja</a>
+            </h2>
+            <p class="news-item__excerpt">A 8. évfolyam a Magyar Zene Házába látogatott: az őskortól a 2010-es évekig tartó zenei utazás vizuális, auditív és taktilis elemekkel. Vajdahunyad vára, Hősök tere, Néprajzi Múzeum és karaoke az úton.</p>
+            <a href="zene-vilagnapja.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 32. U16-os Magyar Atlétika válogatott (2025-09-30) -->
+        <article class="news-item" data-title="U16-os Magyar Atlétika válogatott" data-excerpt="Huszár Júlia (8.a) és a végzett Molnár Marcell második helyezést szerzett kalapácsvetésben a kaposvári nemzetközi ötnemzetes ifjúsági atlétikai versenyen.">
+          <img src="../assets/images/atletika.jpg" alt="U16-os Magyar Atlétika válogatott" class="news-item__image" loading="lazy">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-09-30">2025. szeptember 30.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="atletika-valogatott.html">U16-os Magyar Atlétika válogatott</a>
+            </h2>
+            <p class="news-item__excerpt">Huszár Júlia (8.a) és a végzett Molnár Marcell második helyezést szerzett kalapácsvetésben a kaposvári nemzetközi ötnemzetes ifjúsági atlétikai versenyen.</p>
+            <a href="atletika-valogatott.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 33. Kutatók éjszakája (2025-09-27) -->
+        <article class="news-item" data-title="Kutatók éjszakája" data-excerpt="Hetedikesek az ELTE Savaria Egyetemi Központban: digitális planetárium, kémia- és biológialaborok kísérletekkel és kvízekkel, biológiai szabadulószoba kihívás.">
+          <img src="../assets/images/kutatok-ejszakaja.jpg" alt="Kutatók éjszakája" class="news-item__image" loading="lazy">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-09-27">2025. szeptember 27.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="kutatok-ejszakaja.html">Kutatók éjszakája</a>
+            </h2>
+            <p class="news-item__excerpt">Hetedikesek az ELTE Savaria Egyetemi Központban: digitális planetárium, kémia- és biológialaborok kísérletekkel és kvízekkel, biológiai szabadulószoba kihívás.</p>
+            <a href="kutatok-ejszakaja.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 34. Bringasuli program – 5.a és 5.c (2025-09-26) -->
+        <article class="news-item" data-title="Bringasuli program – 5.a és 5.c" data-excerpt="Ötödikesek kerékpáros közlekedési ismereteket tanultak: ellenőrzés, KRESZ, indítás-megállás, szlalom, jelzés, kanyarodás és játékok. Teljesítményükért oklevelet kaptak.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-09-26">2025. szeptember 26.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="bringasuli-5a-5c.html">Bringasuli program – 5.a és 5.c</a>
+            </h2>
+            <p class="news-item__excerpt">Ötödikesek kerékpáros közlekedési ismereteket tanultak: ellenőrzés, KRESZ, indítás-megállás, szlalom, jelzés, kanyarodás és játékok. Teljesítményükért oklevelet kaptak.</p>
+            <a href="bringasuli-5a-5c.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 35. Egészségnevelési hét (2025-09-26) -->
+        <article class="news-item" data-title="Egészségnevelési hét" data-excerpt="Egészséges táplálkozás TOTÓ vetélkedő. 1-2. évfolyam győztesei: Szabó Júlia 1.a, Pungor Emma 2.b, Török Léna 2.c. 3-4. évfolyam: Kovács Patricia 3.b. Felső tagozat: Hujber Nóra 5.a.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-09-26">2025. szeptember 26.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="egeszsegneveles-het.html">Egészségnevelési hét</a>
+            </h2>
+            <p class="news-item__excerpt">Egészséges táplálkozás TOTÓ vetélkedő. 1-2. évfolyam győztesei: Szabó Júlia 1.a, Pungor Emma 2.b, Török Léna 2.c. 3-4. évfolyam: Kovács Patricia 3.b. Felső tagozat: Hujber Nóra 5.a.</p>
+            <a href="egeszsegneveles-het.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 36. Cirkuszlátogatás – Tudomány a porondon (2025-09-25) -->
+        <article class="news-item" data-title="Cirkuszlátogatás – Tudomány a porondon" data-excerpt="A 7. évfolyam és a 8.c osztály a „Tudomány a porondon" című előadáson vett részt, ahol a cirkusz és a tudomány találkozását élhették át.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-09-25">2025. szeptember 25.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="cirkusz-tudomany.html">Cirkuszlátogatás – Tudomány a porondon</a>
+            </h2>
+            <p class="news-item__excerpt">A 7. évfolyam és a 8.c osztály a „Tudomány a porondon" című előadáson vett részt, ahol a cirkusz és a tudomány találkozását élhették át.</p>
+            <a href="cirkusz-tudomany.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 37. Atlétika U15-16 Országos Bajnokság (2025-09-22) -->
+        <article class="news-item" data-title="Atlétika U15-16 Országos Bajnokság" data-excerpt="Iskolai sportolóink a Szombathelyi Sportiskola 13 érméből 6-ot szereztek (országosan 2. hely). Több érmest adtak kalapácsvetésben, diszkoszvetésben és súlylökésben.">
+          <img src="../assets/images/atletika.jpg" alt="Atlétika U15-16 Országos Bajnokság" class="news-item__image" loading="lazy">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-09-22">2025. szeptember 22.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="atletika-u15-u16-ob.html">Atlétika U15-16 Országos Bajnokság</a>
+            </h2>
+            <p class="news-item__excerpt">Iskolai sportolóink a Szombathelyi Sportiskola 13 érméből 6-ot szereztek (országosan 2. hely). Több érmest adtak kalapácsvetésben, diszkoszvetésben és súlylökésben.</p>
+            <a href="atletika-u15-u16-ob.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 38. Ügyességi csapatbajnokság (2025-09-20) -->
+        <article class="news-item" data-title="Ügyességi csapatbajnokság" data-excerpt="Fiúk és lányok egyaránt megnyerték a súlylökés csapatversenyt. A fiúk ezüstérmet szereztek a távolugrás megyei bajnokságon. Több sportoló jutott a nyíregyházi országos döntőbe.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-09-20">2025. szeptember 20.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="ugyessegi-csapatbajnoksag.html">Ügyességi csapatbajnokság</a>
+            </h2>
+            <p class="news-item__excerpt">Fiúk és lányok egyaránt megnyerték a súlylökés csapatversenyt. A fiúk ezüstérmet szereztek a távolugrás megyei bajnokságon. Több sportoló jutott a nyíregyházi országos döntőbe.</p>
+            <a href="ugyessegi-csapatbajnoksag.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 39. Bűvösvölgy médiaértés-oktató központ, Sopron (2025-09-20) -->
+        <article class="news-item" data-title="Bűvösvölgy médiaértés-oktató központ, Sopron" data-excerpt="A hetedik évfolyam szinte teljes létszámmal vett részt filmkészítésben, híradó-szerkesztésben, magazin-tördelésben, rádióstúdió-munkában és reklámszerkesztésben.">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-09-20">2025. szeptember 20.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="buvosvolgyi-soron.html">Bűvösvölgy médiaértés-oktató központ, Sopron</a>
+            </h2>
+            <p class="news-item__excerpt">A hetedik évfolyam szinte teljes létszámmal vett részt filmkészítésben, híradó-szerkesztésben, magazin-tördelésben, rádióstúdió-munkában és reklámszerkesztésben.</p>
+            <a href="buvosvolgyi-soron.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 40. Zánkán járt a hatodik évfolyam (2025-09-19) -->
+        <article class="news-item" data-title="Zánkán járt a hatodik évfolyam" data-excerpt="Balatoni fürdőzés, hajókázás, frizbi golf, planetáriumi előadás, kalandpark 13 méteres csúszdával, trambulin és csoportos játékok. A diákok vidáman, de fáradtan tértek haza.">
+          <img src="../assets/images/zanka-tabor.jpg" alt="Zánkán járt a hatodik évfolyam" class="news-item__image" loading="lazy">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-09-19">2025. szeptember 19.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="zanka-tabor.html">Zánkán járt a hatodik évfolyam</a>
+            </h2>
+            <p class="news-item__excerpt">Balatoni fürdőzés, hajókázás, frizbi golf, planetáriumi előadás, kalandpark 13 méteres csúszdával, trambulin és csoportos játékok. A diákok vidáman, de fáradtan tértek haza.</p>
+            <a href="zanka-tabor.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 41. Európai Mobilitási Hét (2025-09-19) -->
+        <article class="news-item" data-title="Európai Mobilitási Hét" data-excerpt="Harmadikosok és a 4.b osztály a közlekedésrendészeti központot látogatta meg: közlekedési ismereti feladatok és ügyességi próbák, kis ajándékokkal hazatérve.">
+          <img src="../assets/images/mobilitasi-het.jpg" alt="Európai Mobilitási Hét" class="news-item__image" loading="lazy">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-09-19">2025. szeptember 19.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="europai-mobilitasi-het.html">Európai Mobilitási Hét</a>
+            </h2>
+            <p class="news-item__excerpt">Harmadikosok és a 4.b osztály a közlekedésrendészeti központot látogatta meg: közlekedési ismereti feladatok és ügyességi próbák, kis ajándékokkal hazatérve.</p>
+            <a href="europai-mobilitasi-het.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+        <!-- 42. Tanévkezdés 2025/2026 (2025-09-01) -->
+        <article class="news-item" data-title="Tanévkezdés 2025/2026" data-excerpt="Szeptember 1-én kezdődik az új tanév, várunk minden gyermeket az iskolában! Gyülekezés 7:45-ig az osztálytermekben, hazaengedés 11:40-kor. Az első napon tankönyvosztás – megfelelő táska szükséges.">
+          <img src="../assets/images/school-opening.jpg" alt="Tanévkezdés 2025/2026" class="news-item__image" loading="lazy">
+          <div class="news-item__body">
+            <div class="news-item__meta">
+              <time datetime="2025-09-01">2025. szeptember 1.</time>
+            </div>
+            <h2 class="news-item__title">
+              <a href="tanevkezdes.html">Tanévkezdés 2025/2026</a>
+            </h2>
+            <p class="news-item__excerpt">Szeptember 1-én kezdődik az új tanév, várunk minden gyermeket az iskolában! Gyülekezés 7:45-ig az osztálytermekben, hazaengedés 11:40-kor. Az első napon tankönyvosztás – megfelelő táska szükséges.</p>
+            <a href="tanevkezdes.html" class="news-item__link">Tovább olvasom &rarr;</a>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- No results message -->
+      <div id="news-no-results" class="no-results" style="display: none;">
+        <div class="no-results__icon" aria-hidden="true">
+          <svg width="48" height="48" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            <line x1="8" y1="11" x2="14" y2="11"></line>
+          </svg>
+        </div>
+        <p class="no-results__text">Nincs találat a keresésre.</p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <h3 class="site-footer__heading">Neumann János Általános Iskola</h3>
+          <p class="site-footer__text">9700 Szombathely, Losonc utca 1.</p>
+          <p class="site-footer__text">Szombathely egyik meghatározó általános iskolája, ahol a tudás, a kreativitás és a közösség áll a középpontban.</p>
+        </div>
+        <div>
+          <h3 class="site-footer__heading">Elérhetőség</h3>
+          <ul class="site-footer__list">
+            <li><span class="site-footer__text">Tel: <a href="tel:+3694313399" class="site-footer__link" style="display:inline;">94/313-399</a></span></li>
+            <li><span class="site-footer__text">Mobil: <a href="tel:+36205036336" class="site-footer__link" style="display:inline;">06 20 503 6336</a></span></li>
+            <li><span class="site-footer__text">Email: <a href="mailto:iskola@neumann.szombathely.hu" class="site-footer__link" style="display:inline;">iskola@neumann.szombathely.hu</a></span></li>
+            <li><span class="site-footer__text">Nyitvatartás: 7:00–18:00</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="site-footer__heading">Oldalak</h3>
+          <ul class="site-footer__list">
+            <li><a href="../hirek/index.html" class="site-footer__link">Hírek</a></li>
+            <li><a href="../archivum/index.html" class="site-footer__link">Archívum</a></li>
+            <li><a href="../dokumentumok/index.html" class="site-footer__link">Dokumentumok</a></li>
+            <li><a href="../iskolankrol/index.html" class="site-footer__link">Iskolánkról</a></li>
+            <li><a href="../palyaorientacio/index.html" class="site-footer__link">Pályaorientáció</a></li>
+            <li><a href="../leendo-elsosoknek/index.html" class="site-footer__link">Leendő elsősöknek</a></li>
+            <li><a href="../etkezes/index.html" class="site-footer__link">Étkezés</a></li>
+            <li><a href="../galeria/index.html" class="site-footer__link">Galéria</a></li>
+            <li><a href="../elerhetoseg/index.html" class="site-footer__link">Elérhetőség</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="site-footer__heading">Közösség</h3>
+          <ul class="site-footer__list">
+            <li><a href="https://www.facebook.com/neumann.szhely" class="site-footer__link" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            <li><a href="https://www.e-kreta.hu" class="site-footer__link" target="_blank" rel="noopener noreferrer">E-Kréta</a></li>
+            <li><a href="https://www.flickr.com/photos/129197104@N02/albums/" class="site-footer__link" target="_blank" rel="noopener noreferrer">Flickr galéria</a></li>
+            <li><a href="https://www.youtube.com/watch?v=tI5FoxdTmcc" class="site-footer__link" target="_blank" rel="noopener noreferrer">YouTube csatorna</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>&copy; 2026 Szombathelyi Neumann János Általános Iskola. Minden jog fenntartva.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" aria-label="Vissza a tetejére">
+    <svg width="24" height="24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Scripts -->
+  <script src="../assets/js/content-data.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

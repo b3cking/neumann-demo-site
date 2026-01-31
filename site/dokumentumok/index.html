@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dokumentumok | Neumann János Általános Iskola</title>
+    <meta name="description" content="A Szombathelyi Neumann János Általános Iskola dokumentumai, szabályzatai és közzétételi listája.">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+    <!-- Skip link -->
+    <a class="skip-link" href="#main-content">Ugrás a tartalomhoz</a>
+
+    <!-- Sticky Header -->
+    <header class="site-header" role="banner">
+        <div class="container site-header__inner">
+            <a href="../index.html" class="site-header__logo" aria-label="Kezdőlap">
+                <span class="site-header__logo-icon" aria-hidden="true">N</span>
+                <span class="site-header__logo-text">
+                    Neumann János Általános Iskola
+                    <small>Szombathely</small>
+                </span>
+            </a>
+
+            <nav class="main-nav" aria-label="Fő navigáció">
+                <ul class="main-nav__list">
+                    <li><a href="../index.html" class="main-nav__link">Kezdőlap</a></li>
+                    <li><a href="../hirek/index.html" class="main-nav__link">Hírek</a></li>
+                    <li><a href="../archivum/index.html" class="main-nav__link">Archívum</a></li>
+                    <li><a href="../dokumentumok/index.html" class="main-nav__link main-nav__link--active">Dokumentumok</a></li>
+                    <li><a href="../iskolankrol/index.html" class="main-nav__link">Iskolánkról</a></li>
+                    <li><a href="../palyaorientacio/index.html" class="main-nav__link">Pályaorientáció</a></li>
+                    <li><a href="../leendo-elsosoknek/index.html" class="main-nav__link">Leendő elsősöknek</a></li>
+                    <li><a href="../etkezes/index.html" class="main-nav__link">Étkezés</a></li>
+                    <li><a href="../galeria/index.html" class="main-nav__link">Galéria</a></li>
+                    <li><a href="../elerhetoseg/index.html" class="main-nav__link">Elérhetőség</a></li>
+                </ul>
+            </nav>
+
+            <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menü megnyitása">
+                <span class="menu-toggle__icon">
+                    <span class="menu-toggle__bar"></span>
+                    <span class="menu-toggle__bar"></span>
+                    <span class="menu-toggle__bar"></span>
+                </span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobil navigáció">
+        <ul class="mobile-nav__list">
+            <li><a href="../index.html" class="mobile-nav__link">Kezdőlap</a></li>
+            <li><a href="../hirek/index.html" class="mobile-nav__link">Hírek</a></li>
+            <li><a href="../archivum/index.html" class="mobile-nav__link">Archívum</a></li>
+            <li><a href="../dokumentumok/index.html" class="mobile-nav__link mobile-nav__link--active">Dokumentumok</a></li>
+            <li><a href="../iskolankrol/index.html" class="mobile-nav__link">Iskolánkról</a></li>
+            <li><a href="../palyaorientacio/index.html" class="mobile-nav__link">Pályaorientáció</a></li>
+            <li><a href="../leendo-elsosoknek/index.html" class="mobile-nav__link">Leendő elsősöknek</a></li>
+            <li><a href="../etkezes/index.html" class="mobile-nav__link">Étkezés</a></li>
+            <li><a href="../galeria/index.html" class="mobile-nav__link">Galéria</a></li>
+            <li><a href="../elerhetoseg/index.html" class="mobile-nav__link">Elérhetőség</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main content -->
+    <main id="main-content">
+        <!-- Breadcrumb -->
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+            <div class="container">
+                <ol class="breadcrumb__list">
+                    <li class="breadcrumb__item"><a class="breadcrumb__link" href="../index.html">Kezdőlap</a></li>
+                    <li class="breadcrumb__item breadcrumb__item--active" aria-current="page">Dokumentumok</li>
+                </ol>
+            </div>
+        </nav>
+
+        <!-- Page header -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-header__title">Dokumentumok</h1>
+                <p class="page-header__desc">Intézményi dokumentumok és szabályzatok</p>
+            </div>
+        </section>
+
+        <!-- Documents content -->
+        <section class="section">
+            <div class="container">
+
+                <!-- Search box -->
+                <div class="search-box">
+                    <input type="text" id="doc-search" class="search-box__input" placeholder="Keresés a dokumentumok között..." aria-label="Keresés a dokumentumok között">
+                    <button type="button" id="doc-search-clear" class="search-box__clear" aria-label="Keresés törlése">&times;</button>
+                </div>
+
+                <!-- Accordion -->
+                <div class="accordion">
+
+                    <!-- Category 1: Közzétételi lista (open by default) -->
+                    <div class="accordion__item accordion__item--open">
+                        <button class="accordion__trigger" aria-expanded="true">
+                            <span>Közzétételi lista</span>
+                            <svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </button>
+                        <div class="accordion__panel">
+                            <ul class="doc-list">
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                    <a class="doc-list__link" href="https://neumann-iskola.hu/images/Pdf/Dokumentumok/SzMSz_2021.pdf" target="_blank" rel="noopener noreferrer">Szervezeti és Működési Szabályzat</a>
+                                </li>
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                    <a class="doc-list__link" href="https://neumann-iskola.hu/images/Pdf/Dokumentumok/Pedprog_1_2024.pdf" target="_blank" rel="noopener noreferrer">Pedagógiai Program 1. kötet</a>
+                                </li>
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                    <a class="doc-list__link" href="https://neumann-iskola.hu/images/Pdf/Dokumentumok/Pedprog_2_2024.pdf" target="_blank" rel="noopener noreferrer">Pedagógiai Program 2. kötet</a>
+                                </li>
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                    <a class="doc-list__link" href="https://neumann-iskola.hu/images/Pdf/Dokumentumok/H%C3%A1zirend_2025.pdf" target="_blank" rel="noopener noreferrer">Házirend</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Category 2: Egyéb dokumentumok -->
+                    <div class="accordion__item">
+                        <button class="accordion__trigger" aria-expanded="false">
+                            <span>Egyéb dokumentumok</span>
+                            <svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </button>
+                        <div class="accordion__panel">
+                            <ul class="doc-list">
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                    <a class="doc-list__link" href="https://neumann-iskola.hu/images/etkezes/2026.%20janu%C3%A1r%2012.%20napj%C3%A1t%C3%B3l%20%C3%A9rv%C3%A9nyben%20lev%C5%91%20%C3%A9tkez%C3%A9si%20d%C3%ADjak.pdf" target="_blank" rel="noopener noreferrer">Téritési díj, kötelezettség jogcíme, mértéke</a>
+                                </li>
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                    <a class="doc-list__link" href="https://neumann-iskola.hu/images/Pdf/2025_26/V%C3%A9gzetts%C3%A9gek_2025-2026.pdf" target="_blank" rel="noopener noreferrer">Végzettségek – pedagógus munkakörben foglalkoztatottak</a>
+                                </li>
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                    <a class="doc-list__link" href="https://neumann-iskola.hu/images/Pdf/2025_26/V%C3%A9gzetts%C3%A9gek_NOKS_2025-2026.pdf" target="_blank" rel="noopener noreferrer">Végzettségek – nevelő és oktató munkát segítők</a>
+                                </li>
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                    <a class="doc-list__link" href="https://neumann-iskola.hu/images/Pdf/2025_26/leeskimaradas.pdf" target="_blank" rel="noopener noreferrer">Le- és kimaradás, évfolyamismétlés</a>
+                                </li>
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                    <a class="doc-list__link" href="https://neumann-iskola.hu/images/Pdf/2025_26/tanuloi_letszam.pdf" target="_blank" rel="noopener noreferrer">Iskolai osztályok száma, tanulók létszáma</a>
+                                </li>
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                    <a class="doc-list__link" href="https://neumann-iskola.hu/images/esemenynaptar23_24.pdf" target="_blank" rel="noopener noreferrer">Iskolai tanév helyi rendje</a>
+                                </li>
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                    <a class="doc-list__link" href="https://neumann-iskola.hu/images/Pdf/2025_26/k%C3%B6z%C3%A9piskolai_visszajelz%C3%A9sek_24_25.pdf" target="_blank" rel="noopener noreferrer">Középfokú iskola első két évfolyamán elért tanulmányi eredmények</a>
+                                </li>
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                    <a class="doc-list__link" href="https://neumann-iskola.hu/images/Pdf/Dokumentumok/NEUMANN_Panaszkezelesiszabalyzat%202023.szeptember.pdf" target="_blank" rel="noopener noreferrer">Panaszkezelési szabályzat 2023</a>
+                                </li>
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                                    <span class="doc-list__link">Intézmény nyitvatartása</span>
+                                </li>
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                                    <span class="doc-list__link">Felvételi lehetőségekről szóló tájékoztató</span>
+                                </li>
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                                    <span class="doc-list__link">Beiratkozásra meghatározott idő</span>
+                                </li>
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                                    <span class="doc-list__link">Országos mérés-értékelés eredményei</span>
+                                </li>
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                                    <span class="doc-list__link">Tanórán kívüli foglalkozások</span>
+                                </li>
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                                    <span class="doc-list__link">Hétvégi házi feladat szabályai</span>
+                                </li>
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                                    <span class="doc-list__link">Osztályozó vizsga követelményei</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Category 3: Adatvédelem -->
+                    <div class="accordion__item">
+                        <button class="accordion__trigger" aria-expanded="false">
+                            <span>Adatvédelem</span>
+                            <svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </button>
+                        <div class="accordion__panel">
+                            <ul class="doc-list">
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                    <a class="doc-list__link" href="https://neumann-iskola.hu/images/Pdf/2023_24/adatvedelem/adatkezeles_adatvedelem_suti.pdf" target="_blank" rel="noopener noreferrer">Adatkezelési, adatvédelmi és sütikezelési tájékoztató</a>
+                                </li>
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                    <a class="doc-list__link" href="https://neumann-iskola.hu/images/Pdf/2023_24/adatvedelem/tajekoztato_tanulo_szulo.pdf" target="_blank" rel="noopener noreferrer">Adatkezelési tájékoztató tanulók és szülők részére</a>
+                                </li>
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                    <a class="doc-list__link" href="https://neumann-iskola.hu/images/Pdf/2023_24/adatvedelem/tajekoztato_hang_kep.pdf" target="_blank" rel="noopener noreferrer">Tájékoztató kép és hang rögzítéséről</a>
+                                </li>
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                    <a class="doc-list__link" href="https://neumann-iskola.hu/images/Pdf/2023_24/adatvedelem/tajekoztato_terfigyelo.pdf" target="_blank" rel="noopener noreferrer">Tájékoztató térfigyelőrendszer alkalmazásáról</a>
+                                </li>
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                    <a class="doc-list__link" href="https://neumann-iskola.hu/images/Pdf/2023_24/adatvedelem/adatkezeles_terfigyelo.pdf" target="_blank" rel="noopener noreferrer">Térfigyelőrendszer adatkezelési szabályzata</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Category 4: Munkatervek -->
+                    <div class="accordion__item">
+                        <button class="accordion__trigger" aria-expanded="false">
+                            <span>Munkatervek</span>
+                            <svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </button>
+                        <div class="accordion__panel">
+                            <ul class="doc-list">
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                    <a class="doc-list__link" href="https://neumann-iskola.hu/images/Pdf/2025_26/NEUMANN_Munkaterv_2025-26.pdf" target="_blank" rel="noopener noreferrer">Munkaterv 2025-26</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Category 5: Határtalanul program -->
+                    <div class="accordion__item">
+                        <button class="accordion__trigger" aria-expanded="false">
+                            <span>Határtalanul program</span>
+                            <svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </button>
+                        <div class="accordion__panel">
+                            <ul class="doc-list">
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                    <a class="doc-list__link" href="https://neumann-iskola.hu/images/szlovakia/Besz%C3%A1mol%C3%B3.pdf" target="_blank" rel="noopener noreferrer">Beszámoló a programról 2025</a>
+                                </li>
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                    <a class="doc-list__link" href="https://neumann-iskola.hu/images/erdely/erdely.pdf" target="_blank" rel="noopener noreferrer">Beszámoló a programról 2024</a>
+                                </li>
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                    <a class="doc-list__link" href="https://neumann-iskola.hu/images/Pdf/2022_23/hat%C3%A1rtalanul2023.pdf" target="_blank" rel="noopener noreferrer">Beszámoló a programról 2023</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Category 6: Iskolakert -->
+                    <div class="accordion__item">
+                        <button class="accordion__trigger" aria-expanded="false">
+                            <span>Iskolakert</span>
+                            <svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </button>
+                        <div class="accordion__panel">
+                            <ul class="doc-list">
+                                <li class="doc-list__item">
+                                    <svg class="doc-list__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                    <a class="doc-list__link" href="https://neumann-iskola.hu/images/Pdf/2022_23/ISKOLAKERT.pdf" target="_blank" rel="noopener noreferrer">A kezdetektől</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- No results -->
+                <div id="doc-no-results" class="no-results" hidden>
+                    <p>Nincs találat.</p>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <div class="site-footer__grid">
+                <div>
+                    <h3 class="site-footer__heading">Neumann János Általános Iskola</h3>
+                    <p class="site-footer__text">9700 Szombathely, Losonc utca 1.</p>
+                    <p class="site-footer__text">Szombathely egyik meghatározó általános iskolája, ahol a tudás, a kreativitás és a közösség áll a középpontban.</p>
+                </div>
+                <div>
+                    <h3 class="site-footer__heading">Elérhetőség</h3>
+                    <ul class="site-footer__list">
+                        <li><span class="site-footer__text">Tel: <a href="tel:+3694313399" class="site-footer__link" style="display:inline;">94/313-399</a></span></li>
+                        <li><span class="site-footer__text">Mobil: <a href="tel:+36205036336" class="site-footer__link" style="display:inline;">06 20 503 6336</a></span></li>
+                        <li><span class="site-footer__text">Email: <a href="mailto:iskola@neumann.szombathely.hu" class="site-footer__link" style="display:inline;">iskola@neumann.szombathely.hu</a></span></li>
+                        <li><span class="site-footer__text">Nyitvatartás: 7:00–18:00</span></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="site-footer__heading">Oldalak</h3>
+                    <ul class="site-footer__list">
+                        <li><a href="../hirek/index.html" class="site-footer__link">Hírek</a></li>
+                        <li><a href="../archivum/index.html" class="site-footer__link">Archívum</a></li>
+                        <li><a href="../dokumentumok/index.html" class="site-footer__link">Dokumentumok</a></li>
+                        <li><a href="../iskolankrol/index.html" class="site-footer__link">Iskolánkról</a></li>
+                        <li><a href="../palyaorientacio/index.html" class="site-footer__link">Pályaorientáció</a></li>
+                        <li><a href="../leendo-elsosoknek/index.html" class="site-footer__link">Leendő elsősöknek</a></li>
+                        <li><a href="../etkezes/index.html" class="site-footer__link">Étkezés</a></li>
+                        <li><a href="../galeria/index.html" class="site-footer__link">Galéria</a></li>
+                        <li><a href="../elerhetoseg/index.html" class="site-footer__link">Elérhetőség</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="site-footer__heading">Közösség</h3>
+                    <ul class="site-footer__list">
+                        <li><a href="https://www.facebook.com/neumann.szhely" class="site-footer__link" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                        <li><a href="https://www.e-kreta.hu" class="site-footer__link" target="_blank" rel="noopener noreferrer">E-Kréta</a></li>
+                        <li><a href="https://www.flickr.com/photos/129197104@N02/albums/" class="site-footer__link" target="_blank" rel="noopener noreferrer">Flickr galéria</a></li>
+                        <li><a href="https://www.youtube.com/watch?v=tI5FoxdTmcc" class="site-footer__link" target="_blank" rel="noopener noreferrer">YouTube csatorna</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="site-footer__bottom">
+                <p>&copy; 2026 Szombathelyi Neumann János Általános Iskola. Minden jog fenntartva.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button class="back-to-top" aria-label="Vissza a tetejére">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <!-- Scripts -->
+    <script src="../assets/js/content-data.js"></script>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
